@@ -1,0 +1,11 @@
+{
+  "name": "to-do-pre",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --check index.js && node --test"
+  },
+  "devDependencies": {
+    "jsdom": "31.0.1"
+  }
+}
